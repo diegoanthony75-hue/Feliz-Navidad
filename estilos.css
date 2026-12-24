@@ -1,6 +1,6 @@
 @font-face {
   font-family: Postal;
-  src: url("fuentes/letra.woff2") format("woff2");
+  src: url("fuente/letra.woff2") format("woff2");
   font-display: swap;
 }
 * { box-sizing: border-box }
