@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Una carta de Navidad</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script defer src="navidad.js"></script>
+</head>
+<body>
+  <canvas id="paisaje" aria-hidden="true"></canvas>
+  <canvas id="nieve" aria-hidden="true"></canvas>
+  <button id="pausa" aria-label="Pausar nieve" title="Pausar nieve">Ⅱ</button>
+  <aside id="musica">
+    <button id="tocar" aria-label="Reproducir 7 Years de Lukas Graham">
+      <span id="icono" aria-hidden="true">▶</span> 7 Years · Lukas Graham
+    </button>
+    <audio id="audio" src="7-years.mp3" preload="metadata"></audio>
+    <span id="aviso" role="status"></span>
+  </aside>
+  <main>
+    <section id="portada">
+      <small>24 de diciembre de 2026</small>
+      <h1>Feliz Navidad</h1>
+      <p>Hay una carta para ti</p>
+      <button id="abrir">
+        <span class="sobre" aria-hidden="true">
+          <span class="papel">Con cariño</span>
+          <span class="frente"></span>
+          <span class="tapa"></span>
+          <span class="sello">❄︎</span>
+        </span>
+        <span class="boton">Abrir carta <b>→</b></span>
+      </button>
+    </section>
+
+    <!-- PERSONALIZA AQUÍ el saludo, el mensaje y la firma. -->
+    <article id="carta" hidden>
+      <small>Nochebuena</small>
+      <h2 tabindex="-1">Para ti</h2>
+      <h2 tabindex="-1">Shin Shin</h2>
+      <p>En esta Navidad quiero dedicarte unas palabras que quizás nunca encuentren el momento perfecto para llegar a ti, pero que merecen ser escritas. No lo hago para cambiar el pasado, ni para recuperar lo que alguna vez fue, sino porque hay personas que, aunque dejen de formar parte de nuestros días, jamás dejan de ocupar un pequeño espacio en nuestros recuerdos. Y tú eres una de esas personas.</p>
+      <p>A veces la vida nos permite conocer personas maravillosas sin prometernos que estarán para siempre. Algunas llegan para regalarnos momentos inolvidables, enseñarnos cosas que jamás imaginamos y dejarnos recuerdos que, por más que pase el tiempo, siguen teniendo un significado especial. Quizás nuestros caminos tomaron direcciones diferentes, quizás las cosas no sucedieron como alguna vez imaginamos, pero eso no significa que lo vivido haya perdido su valor.</p>
+      <p>Hoy, en una fecha tan especial, quiero agradecer por haberte conocido, por las sonrisas que alguna vez provocaste, por las conversaciones que hicieron especiales mis días y por cada pequeño instante que, sin saberlo, terminó convirtiéndose en un recuerdo que guardaré con cariño. Porque hay momentos que no necesitan repetirse para seguir siendo bonitos, y personas que no necesitan estar cerca para haber significado mucho.</p>
+      <p>Deseo de todo corazón que esta Navidad esté llena de tranquilidad, amor y felicidad para ti. Que nunca te falten motivos para sonreír, personas que te abracen sinceramente y sueños que te hagan levantarte cada mañana con ilusión. Que la vida te sorprenda con cosas hermosas, que cada lágrima se convierta en una nueva enseñanza y que encuentres felicidad incluso en los días más sencillos.</p>
+      <p>Ojalá nunca dudes de lo mucho que vales. Ojalá siempre tengas cerca personas que sepan cuidar tu corazón, valorar tu presencia y recordarte lo maravillosa que puede ser la vida. Mereces recibir todo ese cariño que tantas veces has dado, mereces cumplir tus sueños y encontrar razones para sonreír incluso cuando las cosas no salgan como esperabas.</p>
+      <p>Y si alguna vez la vida te hace recordar aquellos momentos que compartimos, espero que puedas hacerlo con una sonrisa. Yo prefiero quedarme con lo bonito, con lo sincero y con todo aquello que alguna vez nos hizo felices. Porque no todas las historias necesitan un final perfecto para haber sido especiales.</p>
+      <p>No sé qué nos tenga preparado el futuro, ni si algún día volveremos a coincidir como antes. Pero, mientras tanto, quiero desearte lo mejor, incluso desde la distancia. Porque cuando alguien ha sido importante de verdad, uno aprende que querer también significa desearle felicidad, aunque ya no forme parte de su vida.</p>
+      <p>Feliz Navidad 🎄🤍</p>
+      <p>Que la vida te cuide, que Dios ilumine cada uno de tus pasos y que nunca te falten razones para ser feliz. Gracias por haber formado parte de mi historia. Hay recuerdos que el tiempo no borra, solamente enseña a guardar en un lugar bonito del corazón.</p>
+      <footer>Con mucho cariño, hoy y siempre. ❤️<strong>Tu mapachito</strong></footer>
+      <button id="ver" class="boton">Mi deseo de Navidad ✦</button>
+      <button id="cerrar" class="volver">Volver al sobre</button>
+    </article>
+
+    <section id="deseo" hidden>
+      <div class="arbol" aria-hidden="true">✦</div>
+      <h2 tabindex="-1">Mi deseo</h2>
+      <p>Que la vida te cuide, que Dios ilumine cada uno de tus pasos y que nunca te falten razones para ser feliz. 🤍</p>
+      <button id="leer" class="boton">Leer de nuevo</button>
+      <button id="inicio" class="volver">Volver al sobre</button>
+    </section>
+  </main>
+</body>
+</html>
